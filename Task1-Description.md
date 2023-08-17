@@ -1,9 +1,10 @@
 # Preparation:
 Checkout the repository from https://github.com/d3v1anX/task1
+
 The base is:
-Laravel 10.2.6
-Livewire 3.0.0-beta.9
-Laravel Jetstream
+* Laravel 10.2.6
+* Livewire 3.0.0-beta.9
+* Laravel Jetstream
 
 # Task:
 Imagine you are a driving instructor and you have at least 5 driving students every day.
